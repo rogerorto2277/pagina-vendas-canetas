@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" role="img" aria-label="Composição abstrata com caneta injetora em tons de pérola e ouro, anéis dourados e linhas fluidas">
+  <defs>
+    <linearGradient id="ouro" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F6E7B4"/>
+      <stop offset=".5" stop-color="#C8A253"/>
+      <stop offset="1" stop-color="#8E6C26"/>
+    </linearGradient>
+    <linearGradient id="ouroH" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8E6C26"/>
+      <stop offset=".5" stop-color="#F6E7B4"/>
+      <stop offset="1" stop-color="#9F7D32"/>
+    </linearGradient>
+    <linearGradient id="perola" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#C9D4D2"/>
+      <stop offset=".28" stop-color="#FFFFFF"/>
+      <stop offset=".62" stop-color="#EEF2F0"/>
+      <stop offset="1" stop-color="#B4C2BF"/>
+    </linearGradient>
+    <linearGradient id="vidro" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0B2A30"/>
+      <stop offset=".5" stop-color="#1B5A57"/>
+      <stop offset="1" stop-color="#0B2A30"/>
+    </linearGradient>
+    <linearGradient id="esmeralda" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3DB58E"/>
+      <stop offset="1" stop-color="#14573F"/>
+    </linearGradient>
+    <radialGradient id="halo" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#C8A253" stop-opacity=".42"/>
+      <stop offset=".6" stop-color="#C8A253" stop-opacity=".08"/>
+      <stop offset="1" stop-color="#C8A253" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="verde" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#2FA07C" stop-opacity=".35"/>
+      <stop offset="1" stop-color="#2FA07C" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="sombra" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="22" stdDeviation="20" flood-color="#000" flood-opacity=".5"/>
+    </filter>
+    <filter id="brilho" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="4"/>
+    </filter>
+  </defs>
+
+  <!-- halos -->
+  <ellipse cx="450" cy="285" rx="330" ry="250" fill="url(#halo)"/>
+  <ellipse cx="640" cy="170" rx="190" ry="150" fill="url(#verde)"/>
+
+  <!-- anéis -->
+  <g fill="none" stroke="url(#ouro)">
+    <circle cx="450" cy="280" r="132" stroke-opacity=".75" stroke-width="1.6"/>
+    <circle cx="450" cy="280" r="190" stroke-opacity=".45" stroke-width="1.2" stroke-dasharray="2 9"/>
+    <circle cx="450" cy="280" r="250" stroke-opacity=".28" stroke-width="1"/>
+    <path d="M200 280a250 250 0 0 1 250-250" stroke-opacity=".9" stroke-width="2.2" stroke-linecap="round"/>
+    <path d="M700 280a250 250 0 0 1-250 250" stroke-opacity=".9" stroke-width="2.2" stroke-linecap="round"/>
+  </g>
+
+  <!-- linhas fluidas -->
+  <g fill="none" stroke="url(#ouro)" stroke-linecap="round">
+    <path d="M40 430C190 330 280 480 450 380S720 250 870 330" stroke-opacity=".7" stroke-width="2"/>
+    <path d="M40 470C200 370 300 510 460 420S730 300 870 372" stroke-opacity=".38" stroke-width="1.4"/>
+    <path d="M40 390C180 290 270 440 440 340S710 210 870 290" stroke-opacity=".38" stroke-width="1.4"/>
+  </g>
+
+  <!-- caneta -->
+  <g transform="translate(450 282) rotate(-32) scale(1.22)" filter="url(#sombra)">
+    <!-- agulha / ponta -->
+    <rect x="-200" y="-5" width="30" height="10" rx="3" fill="#C9D4D2"/>
+    <rect x="-226" y="-2" width="30" height="4" rx="2" fill="#E8EEEC"/>
+    <!-- anel dourado de base -->
+    <rect x="-172" y="-30" width="14" height="60" rx="5" fill="url(#ouroH)"/>
+    <!-- corpo -->
+    <rect x="-160" y="-34" width="250" height="68" rx="22" fill="url(#perola)"/>
+    <rect x="-160" y="-34" width="250" height="14" rx="7" fill="#fff" opacity=".7"/>
+    <!-- visor -->
+    <rect x="-120" y="-16" width="108" height="32" rx="11" fill="url(#vidro)" stroke="url(#ouro)" stroke-width="1.6"/>
+    <rect x="-112" y="-9" width="62" height="18" rx="7" fill="url(#esmeralda)" opacity=".85"/>
+    <g stroke="#EBD595" stroke-width="1.5" opacity=".9" stroke-linecap="round">
+      <line x1="-36" y1="-8" x2="-36" y2="8"/><line x1="-22" y1="-5" x2="-22" y2="5"/>
+      <line x1="-8" y1="-8" x2="-8" y2="8"/>
+    </g>
+    <!-- faixa dourada -->
+    <rect x="12" y="-34" width="10" height="68" fill="url(#ouroH)"/>
+    <rect x="30" y="-34" width="3" height="68" fill="#B4C2BF" opacity=".6"/>
+    <!-- botão -->
+    <rect x="90" y="-26" width="22" height="52" rx="6" fill="url(#ouroH)"/>
+    <rect x="112" y="-30" width="64" height="60" rx="16" fill="url(#perola)"/>
+    <rect x="112" y="-30" width="64" height="12" rx="6" fill="#fff" opacity=".7"/>
+    <rect x="176" y="-22" width="12" height="44" rx="5" fill="url(#ouro)"/>
+  </g>
+
+  <!-- brilhos -->
+  <g fill="#F6E7B4">
+    <circle cx="214" cy="128" r="3" opacity=".9"/>
+    <circle cx="700" cy="90" r="4" opacity=".8"/>
+    <circle cx="780" cy="300" r="2.5" opacity=".7"/>
+    <circle cx="122" cy="260" r="2.5" opacity=".6"/>
+    <circle cx="640" cy="470" r="3" opacity=".8"/>
+    <circle cx="330" cy="500" r="2" opacity=".6"/>
+    <g filter="url(#brilho)" opacity=".7">
+      <circle cx="700" cy="90" r="9"/><circle cx="214" cy="128" r="8"/>
+    </g>
+  </g>
+  <g stroke="#F6E7B4" stroke-width="1.6" stroke-linecap="round" opacity=".85">
+    <path d="M760 150v26M747 163h26"/>
+    <path d="M150 400v20M140 410h20"/>
+  </g>
+</svg>
